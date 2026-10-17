@@ -1864,15 +1864,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rod-telemetry"
-version = "0.1.0"
-dependencies = [
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "rod-worker"
+name = "rod-supermarket-worker"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1882,12 +1874,39 @@ dependencies = [
  "rod-contracts",
  "rod-messaging",
  "rod-telemetry",
+ "rod-worker-core",
  "serde",
  "serde_json",
  "sqlx",
  "thiserror",
  "tokio",
  "tower-http 0.7.1",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "rod-telemetry"
+version = "0.1.0"
+dependencies = [
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "rod-worker-core"
+version = "0.1.0"
+dependencies = [
+ "axum",
+ "object_store",
+ "rod-auth-core",
+ "rod-contracts",
+ "rod-messaging",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "thiserror",
+ "tokio",
  "tracing",
  "uuid",
 ]

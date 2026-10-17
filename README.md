@@ -6,7 +6,7 @@ Serviços de backend do cluster de casa, numa única workspace Rust:
 |---|---|
 | `rod-auth` | Camada de identidade sobre o Keycloak: usuários, dispositivos, permissões |
 | `rod-ai` | Inferência genérica de modelos (OCR e qualquer modelo futuro), acionada por mensagens |
-| `rod-worker` | Sincronização genérica com o app (supermercado e fluxos futuros) |
+| `rod-supermarket-worker` | Sincronização do fluxo de supermercado com o app (um worker por negócio) |
 
 O plano completo de construção está em [PLAN.md](PLAN.md).
 
