@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "services/*"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+rod-contracts = { path = "crates/rod-contracts" }
+rod-messaging = { path = "crates/rod-messaging" }
+rod-auth-core = { path = "crates/rod-auth-core" }
+rod-telemetry = { path = "crates/rod-telemetry" }
+
+anyhow = "1"
+async-nats = "0.50"
+axum = "0.8"
+jsonwebtoken = "11"
+object_store = { version = "0.14", features = ["aws"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "tls-rustls", "postgres", "macros", "migrate", "uuid", "chrono", "json"] }
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
+tower-http = { version = "0.7", features = ["trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1", features = ["v7", "serde"] }
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1

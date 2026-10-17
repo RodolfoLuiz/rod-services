@@ -1,0 +1,9 @@
+name: rod-ai
+namespace: rod-ai
+repo: RodolfoLuiz/rod-services
+mesh: true
+backend:
+  port: 8080
+  dbs: [minio, nats]
+frontend: {}
+callers: []

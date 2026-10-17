@@ -1,0 +1,10 @@
+name: rod-worker
+namespace: rod-worker
+repo: RodolfoLuiz/rod-services
+mesh: true
+pathPrefix: sync
+backend:
+  port: 8080
+  dbs: [postgres, minio, nats]
+frontend: {}
+callers: []

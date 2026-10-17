@@ -1,0 +1,2 @@
+CREATE DATABASE rod_auth;
+CREATE DATABASE rod_worker;
