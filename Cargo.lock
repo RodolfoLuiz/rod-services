@@ -1811,24 +1811,17 @@ dependencies = [
 ]
 
 [[package]]
-name = "rod-auth"
+name = "rod-contracts"
 version = "0.1.0"
 dependencies = [
- "anyhow",
- "axum",
- "rod-auth-core",
- "rod-telemetry",
  "serde",
  "serde_json",
- "sqlx",
- "tokio",
- "tower-http 0.7.1",
- "tracing",
+ "thiserror",
  "uuid",
 ]
 
 [[package]]
-name = "rod-auth-core"
+name = "rod-jwt"
 version = "0.1.0"
 dependencies = [
  "axum",
@@ -1838,16 +1831,6 @@ dependencies = [
  "thiserror",
  "tokio",
  "tracing",
-]
-
-[[package]]
-name = "rod-contracts"
-version = "0.1.0"
-dependencies = [
- "serde",
- "serde_json",
- "thiserror",
- "uuid",
 ]
 
 [[package]]
@@ -1870,8 +1853,8 @@ dependencies = [
  "anyhow",
  "axum",
  "object_store",
- "rod-auth-core",
  "rod-contracts",
+ "rod-jwt",
  "rod-messaging",
  "rod-telemetry",
  "rod-worker-core",
@@ -1899,8 +1882,8 @@ version = "0.1.0"
 dependencies = [
  "axum",
  "object_store",
- "rod-auth-core",
  "rod-contracts",
+ "rod-jwt",
  "rod-messaging",
  "serde",
  "serde_json",

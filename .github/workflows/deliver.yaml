@@ -4,17 +4,6 @@ on:
   workflow_dispatch: {}
 
 jobs:
-  rod-auth:
-    uses: RodolfoLuiz/definitions/.github/workflows/app-delivery.yaml@main
-    with:
-      app_name: rod-auth
-      has_frontend: false
-      context: .
-      dockerfile: docker/Dockerfile
-      build_args: SERVICE=rod-auth
-      test_dir: .
-    secrets: inherit
-
   rod-supermarket-worker:
     uses: RodolfoLuiz/definitions/.github/workflows/app-delivery.yaml@main
     with:

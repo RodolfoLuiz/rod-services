@@ -1,5 +1,5 @@
 [package]
-name = "rod-auth-core"
+name = "rod-jwt"
 version.workspace = true
 edition.workspace = true
 publish.workspace = true

@@ -7,7 +7,7 @@ publish.workspace = true
 [dependencies]
 rod-contracts.workspace = true
 rod-messaging.workspace = true
-rod-auth-core.workspace = true
+rod-jwt.workspace = true
 rod-worker-core.workspace = true
 rod-telemetry.workspace = true
 anyhow.workspace = true

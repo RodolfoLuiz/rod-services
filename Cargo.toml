@@ -10,7 +10,7 @@ publish = false
 [workspace.dependencies]
 rod-contracts = { path = "crates/rod-contracts" }
 rod-messaging = { path = "crates/rod-messaging" }
-rod-auth-core = { path = "crates/rod-auth-core" }
+rod-jwt = { path = "crates/rod-jwt" }
 rod-telemetry = { path = "crates/rod-telemetry" }
 rod-worker-core = { path = "crates/rod-worker-core" }
 

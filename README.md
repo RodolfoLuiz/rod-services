@@ -1,10 +1,9 @@
 # rod-services
 
-Serviços de backend do cluster de casa, numa única workspace Rust:
+Serviços de backend do cluster de casa, numa única workspace Rust. A autenticação fica no Keycloak e no gateway do Istio, sem serviço próprio.
 
 | Serviço | Papel |
 |---|---|
-| `rod-auth` | Camada de identidade sobre o Keycloak: usuários, dispositivos, permissões |
 | `rod-ai` | Inferência genérica de modelos (OCR e qualquer modelo futuro), acionada por mensagens |
 | `rod-supermarket-worker` | Sincronização do fluxo de supermercado com o app (um worker por negócio) |
 
